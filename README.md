@@ -1,4 +1,4 @@
-# バーチャル黒柴育成（ポチャくん）
+# いつでもポチャくん🐶
 
 GitHub Pages用の単体版です。`index.html` をリポジトリに置いて、Settings → Pages で公開してください。
 
